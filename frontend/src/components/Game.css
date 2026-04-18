@@ -67,6 +67,8 @@
   font-size: 1.1rem;
   font-family: 'Poppins', sans-serif;
   transition: all 0.3s ease;
+  width: 100%;   
+  box-sizing: border-box;
 }
 
 .input-group input:focus {
