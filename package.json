@@ -1,0 +1,25 @@
+{
+  "name": "rps-battle-arena",
+  "version": "1.0.0",
+  "description": "Full-stack Rock Paper Scissors game with React, Express, and MongoDB",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [
+    "rock-paper-scissors",
+    "react",
+    "express",
+    "mongodb",
+    "game"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
